@@ -24,7 +24,7 @@ const router = createBrowserRouter([
     ) 
   },
   {
-    path: "/bammm",
+    path: "/bammm2",
     element: ( <>
      <bam/>
      
