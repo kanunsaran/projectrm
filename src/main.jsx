@@ -6,16 +6,28 @@ import './index.css'
 import App from './App.jsx'
 import Index from './index.jsx'
 import {Dash,Dash2} from './dashbord.jsx'
+import bam from './bam1'
 const router = createBrowserRouter([
   {
     path: "/",
     element: <div>Hello World</div>,
   },
+
   {
     path: "/Index",
     element: ( <>
      <Index/>
      <Index/>
+    </>
+     
+
+    ) 
+  },
+  {
+    path: "/bammm",
+    element: ( <>
+     <bam/>
+     
     </>
      
 
