@@ -5,6 +5,7 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
 import Index from './index.jsx'
+import {K1,K2} from './kanun.jsx'
 import {Dash,Dash2} from './dashbord.jsx'
 const router = createBrowserRouter([
   {
@@ -16,11 +17,23 @@ const router = createBrowserRouter([
     element: ( <>
      <Index/>
      <Index/>
+
     </>
      
 
     ) 
   },
+  {
+    path: "/kkk",
+    element: ( <>
+      <K1/>
+      <K2/>
+ 
+     </>
+      
+ 
+     ) 
+  }
 ]);
 
 createRoot(document.getElementById('root')).render(
