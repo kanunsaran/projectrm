@@ -32,7 +32,7 @@ export function K1() {
     return (
         <>
             <div className="flex justify-center flex-row">
-                <div className=" bg-red-500" data-aos="flip-up" >kanun</div>
+                <div className=" bg-red-500" data-aos="flip-up" >kanund</div>
                 <div>saran</div>
                 <div>number : {number} </div>
                 <div><Link to={'/Index'} onClick={showAlert} data-aos="flip-left" className="p-5 bg-amber-200">click</Link></div>
