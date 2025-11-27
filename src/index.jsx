@@ -1,7 +1,8 @@
+
 function Index() {
     return (
         <>
-            <div>kanun</div>
+            <div className="bg-red-500">kanun</div>
             <div>bam</div>
         </>
     )
